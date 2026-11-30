@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Rosace CSV</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="csv.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body><main>
+  <h1>Rosace CSV</h1>
+  <p>Visualisez vos scores de compétences sur une échelle de 0 à 5.</p>
+  <div class="layout">
+    <section><h2>Données</h2>
+      <label for="file">Importer un fichier CSV</label><input id="file" type="file" accept=".csv,text/csv">
+      <label for="csv">Compétences et scores</label>
+      <textarea id="csv" rows="10" spellcheck="false">competence,score
+Animation,4
+Organisation,3
+Communication,5
+Documentation,2
+Coopération,4
+Transmission,3</textarea>
+      <button id="draw">Tracer la rosace</button>
+      <a href="example.csv" download>Télécharger l’exemple</a>
+      <p id="status" role="status"></p>
+    </section>
+    <section><h2>Aperçu</h2>
+      <canvas id="chart" width="1000" height="1000" role="img" aria-label="Rosace des scores détaillés dans le tableau ci-dessous"></canvas>
+      <button id="save">Exporter en PNG</button>
+      <table><caption>Valeurs représentées</caption><thead><tr><th>Compétence</th><th>Score / 5</th></tr></thead><tbody></tbody></table>
+    </section>
+  </div>
+</main></body></html>
